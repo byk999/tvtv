@@ -1,0 +1,381 @@
+#EXTM3U url-tvg="https://epg.ovh/pltv.xml"
+#EXTINF:-1,PL: TVP FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214975
+#EXTINF:-1,PL: TVP 1 FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214974
+#EXTINF:-1,PL: TVP 2 FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214973
+#EXTINF:-1,PL: TVP 3
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214972
+#EXTINF:-1,PL: TV4 FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214971
+#EXTINF:-1,PL: Tele 5
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214970
+#EXTINF:-1,PL: TV6
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214969
+#EXTINF:-1,PL: Polsat FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214968
+#EXTINF:-1,PL: Polsat 2 FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214967
+#EXTINF:-1,PL: Super Polsat
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214966
+#EXTINF:-1,PL: TVN FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214965
+#EXTINF:-1,PL: TVN 7 FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214964
+#EXTINF:-1,PL: TVS
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214963
+#EXTINF:-1,PL: TTV FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214962
+#EXTINF:-1,PL: TV PULS FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214961
+#EXTINF:-1,PL: Polsat Rodzina
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214960
+#EXTINF:-1,▂ ▄☆ PL: KINO ☆▄ ▂
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214959
+#EXTINF:-1,PL: Canal+ Premium FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214958
+#EXTINF:-1,PL: Canal+1 FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/395798
+#EXTINF:-1,PL: Canal+ Family FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/395799
+#EXTINF:-1,PL: Canal+ Dokument FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214955
+#EXTINF:-1,PL: Canal+ Now FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214954
+#EXTINF:-1,PL: CANAL+ FILM FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214953
+#EXTINF:-1,PL: Canal+ Seriale FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214952
+#EXTINF:-1,PL: FilmBox Extra FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214951
+#EXTINF:-1,PL: Filmbox Premium FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214950
+#EXTINF:-1,PL: FilmBox Family
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214948
+#EXTINF:-1,PL: Filmbox Arthouse
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214947
+#EXTINF:-1,PL: Cinemax FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214946
+#EXTINF:-1,PL: Cinemax 2 FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214945
+#EXTINF:-1,PL: HBO1 FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214944
+#EXTINF:-1,PL: HBO2 FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214943
+#EXTINF:-1,PL: HBO3 FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214942
+#EXTINF:-1,PL: VOD 205
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214941
+#EXTINF:-1,PL: VOD 206
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214940
+#EXTINF:-1,PL: VOD 207
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214939
+#EXTINF:-1,PL: VOD 208
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214938
+#EXTINF:-1,▂ ▄☆ PL: SERIALE ☆▄ ▂
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214937
+#EXTINF:-1,PL: KINO POLSKA FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214936
+#EXTINF:-1,PL: FX
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214934
+#EXTINF:-1,PL: Fox Comedy
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214933
+#EXTINF:-1,PL: Fox Comedy FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214932
+#EXTINF:-1,PL: AXN FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214930
+#EXTINF:-1,PL: AXN White
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214929
+#EXTINF:-1,PL: AXN Black
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214928
+#EXTINF:-1,PL: AXN SPIN FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214927
+#EXTINF:-1,PL: SciFi FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214926
+#EXTINF:-1,PL: 13 Ulica FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214925
+#EXTINF:-1,PL: E! Entertainment FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214924
+#EXTINF:-1,PL: TVP SERIALE
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214923
+#EXTINF:-1,PL: CBS Europa FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214922
+#EXTINF:-1,PL: Polsat Seriale
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214921
+#EXTINF:-1,PL: Comedy Central FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214920
+#EXTINF:-1,PL: TLC FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214919
+#EXTINF:-1,PL: Paramount Channel FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214918
+#EXTINF:-1,PL: AMC FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214917
+#EXTINF:-1,PL: TVP Kultura
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214916
+#EXTINF:-1,PL: Travel Channel FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214915
+#EXTINF:-1,PL: TVN Fabula
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214914
+#EXTINF:-1,PL: TVN Turbo FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214913
+#EXTINF:-1,PL: Adventure FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214912
+#EXTINF:-1,PL: Da Vinci
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214911
+#EXTINF:-1,PL: Food Network FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214910
+#EXTINF:-1,PL: DOMO+ FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214909
+#EXTINF:-1,PL: DTX FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214908
+#EXTINF:-1,▂ ▄☆ PL: GENERAL ☆▄ ▂
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214907
+#EXTINF:-1,PL: Fokus TV
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214906
+#EXTINF:-1,PL: Kuchnia+ FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214905
+#EXTINF:-1,PL: Motowizja FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214904
+#EXTINF:-1,PL: Nuta TV
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214903
+#EXTINF:-1,PL: Romance TV
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214902
+#EXTINF:-1,PL: WP
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214901
+#EXTINF:-1,PL: Active Family
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214900
+#EXTINF:-1,PL: BBC Brit FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214899
+#EXTINF:-1,PL: BBC FIRST FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214898
+#EXTINF:-1,▂ ▄☆ PL: INFORMACJA ☆▄ ▂
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214897
+#EXTINF:-1,PL: TVN 24 FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214896
+#EXTINF:-1,PL: Polsat News FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214894
+#EXTINF:-1,PL: Polsat News 2
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214893
+#EXTINF:-1,PL: Polsat News Polityka
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214892
+#EXTINF:-1,PL: TV Republika
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214891
+#EXTINF:-1,PL: wPolsce
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214890
+#EXTINF:-1,PL: TVP INFO FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214889
+#EXTINF:-1,PL: Polsat Comedy Central Extra
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214888
+#EXTINF:-1,▂ ▄☆ PL: DZIECI ☆▄ ▂
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214887
+#EXTINF:-1,PL: Polsat Jim Jam
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214886
+#EXTINF:-1,PL: Boomerang FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214885
+#EXTINF:-1,PL: Cartoon Network FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214884
+#EXTINF:-1,PL: Disney XD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214883
+#EXTINF:-1,PL: Disney Channel FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214882
+#EXTINF:-1,PL: Disney Junior HD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214881
+#EXTINF:-1,PL: Nick Jr
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214880
+#EXTINF:-1,PL: Nickelodeon
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214879
+#EXTINF:-1,PL: NickToons FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214878
+#EXTINF:-1,PL: teleTOON+ FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214877
+#EXTINF:-1,PL: MiniMini+ FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214876
+#EXTINF:-1,PL: BBC Cbeebies
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214875
+#EXTINF:-1,PL: Polsat Games
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214874
+#EXTINF:-1,▂ ▄☆ PL: KULTURA ☆▄ ▂
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214873
+#EXTINF:-1,PL: Nat Geo FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214872
+#EXTINF:-1,PL: Nat Geo Wild FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214871
+#EXTINF:-1,PL: Nat Geo People FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214870
+#EXTINF:-1,PL: Animal Planet FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214869
+#EXTINF:-1,PL: Planete+ FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214868
+#EXTINF:-1,PL: CI Polsat FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214867
+#EXTINF:-1,PL: History FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214866
+#EXTINF:-1,PL: History 2 FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214865
+#EXTINF:-1,PL: TVP Historia
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214864
+#EXTINF:-1,PL: Polsat Viasat History FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214863
+#EXTINF:-1,PL: ID FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214862
+#EXTINF:-1,PL: BBC Earth FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214861
+#EXTINF:-1,PL: Polsat Doku FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214860
+#EXTINF:-1,PL: Discovery FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214859
+#EXTINF:-1,PL: Discovery Science FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214858
+#EXTINF:-1,PL: Discovery Life FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214857
+#EXTINF:-1,PL: Discovery Historia
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214856
+#EXTINF:-1,PL: Disco Polo Music
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214855
+#EXTINF:-1,PL: 4Fun Kids
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214854
+#EXTINF:-1,PL: 4Fun Dance
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214853
+#EXTINF:-1,PL: Polsat Viasat Nature FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214852
+#EXTINF:-1,PL:Polsat Viasat Explore FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214851
+#EXTINF:-1,▂ ▄☆ PL: SPORT ☆▄ ▂
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214850
+#EXTINF:-1,PL: Polsat Sport 1 HD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214849
+#EXTINF:-1,PL:Polsat Sport 1 FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214848
+#EXTINF:-1,PL: Polsat Sport 3 HD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214847
+#EXTINF:-1,PL:Polsat Sport 3 FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214846
+#EXTINF:-1,PL: Polsat Sport 2 HD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214845
+#EXTINF:-1,PL: Polsat Sport 2 FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214844
+#EXTINF:-1,PL: Canal+ Sport 1 FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214843
+#EXTINF:-1,PL: Canal+ Sport 2 FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214842
+#EXTINF:-1,PL: CANAL+ SPORT 3 FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214841
+#EXTINF:-1,PL: CANAL+ SPORT 4 FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214840
+#EXTINF:-1,PL: Canal+ Sport 5 FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214839
+#EXTINF:-1,PL: Sport klub FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214838
+#EXTINF:-1,PL: TVP Sport HD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214837
+#EXTINF:-1,PL: TVP Sport FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214836
+#EXTINF:-1,PL: Eurosport 1 HD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214835
+#EXTINF:-1,PL: Eurosport 2 HD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214833
+#EXTINF:-1,PL: Eurosport 2 FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214832
+#EXTINF:-1,PL: Eleven Sports 1 HD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214831
+#EXTINF:-1,PL: Eleven Sports 1 FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214830
+#EXTINF:-1,PL: Eleven Sports 2 FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214829
+#EXTINF:-1,PL: Eleven Sports 3 HD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214828
+#EXTINF:-1,PL: Eleven Sports 3 FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214827
+#EXTINF:-1,PL: ELEVEN SPORTS 4 HD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214826
+#EXTINF:-1,PL: ELEVEN SPORTS 4 FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214825
+#EXTINF:-1,PL: Extreme Sports HD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214824
+#EXTINF:-1,PL: Extreme Sports FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214823
+#EXTINF:-1,PL: Polsat Sport Premium 1 FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214822
+#EXTINF:-1,PL: Polsat Sport Premium 2 FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214821
+#EXTINF:-1,PL: Polsat Sport Premium PPV 3
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214820
+#EXTINF:-1,PL: Polsat Sport Premium PPV 4
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214819
+#EXTINF:-1,PL: Polsat Sport Premium PPV 5
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214818
+#EXTINF:-1,PL: Polsat Sport Premium PPV 6
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214817
+#EXTINF:-1,PL: Fightbox FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214816
+#EXTINF:-1,PL: Polsat Sport Fight HD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214814
+#EXTINF:-1,PL: Polsat Sport Fight FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214813
+#EXTINF:-1,PL: Golf Zone
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214812
+#EXTINF:-1,PL: Red Carpet TV
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214810
+#EXTINF:-1,PL: Puls 2
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214809
+#EXTINF:-1,▂ ▄☆ PL: MUZYKA ☆▄ ▂
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214807
+#EXTINF:-1,PL: MTV Live FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214806
+#EXTINF:-1,PL: MTV Music 00s
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214802
+#EXTINF:-1,PL: TVP Rozrywka
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214801
+#EXTINF:-1,PL: Kino Polska Muzyka
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214800
+#EXTINF:-1,PL: Ale kino+ FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214799
+#EXTINF:-1,PL: TVP ABC
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214798
+#EXTINF:-1,PL: Polsat Cafe FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214797
+#EXTINF:-1,PL: Polsat Play HD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214796
+#EXTINF:-1,PL: Polsat Play FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214795
+#EXTINF:-1,PL: Polo TV
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214794
+#EXTINF:-1,PL: Metro
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214793
+#EXTINF:-1,PL: Zoom TV
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214792
+#EXTINF:-1,PL: NOVELA TV
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214791
+#EXTINF:-1,PL: Sundance FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214790
+#EXTINF:-1,PL: TVN Style FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214789
+#EXTINF:-1,PL: HGTV FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214787
+#EXTINF:-1,PL: Nowa TV
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214786
+#EXTINF:-1,PL: CBS Reality FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214784
+#EXTINF:-1,PL: Epic Drama FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214783
+#EXTINF:-1,PL: Warner TV
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214782
+#EXTINF:-1,PL: Polsat Film FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214781
+#EXTINF:-1,PL: Kino TV FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214780
+#EXTINF:-1,PL: Stopklatka
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214779
+#EXTINF:-1,PL: Stars TV
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214778
+#EXTINF:-1,PL: 4Fun TV
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214777
+#EXTINF:-1,PL: Polsat Music FHD
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214776
+#EXTINF:-1,PL: VOX Music TV
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214775
+#EXTINF:-1,PL: Eska TV
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214774
+#EXTINF:-1,PL: Eska TV Extra
+http://tv5star.com:8080/nasa534/cmeBdSsEXM/214772

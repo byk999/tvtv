@@ -1,0 +1,95 @@
+#EXTM3U url-tvg="https://epg.ovh/pltv.xml"
+#EXTINF:-1 tvg-id="" tvg-name="RMF FM" tvg-logo="http://logo.tvmedia.io/images/radio/rmffm.png" group-title="Radio Polskie Stacje",RMF FM
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151268
+#EXTINF:-1 tvg-id="" tvg-name="Radio ZET" tvg-logo="http://logo.tvmedia.io/images/radio/RadioZet.png" group-title="Radio Polskie Stacje",Radio ZET
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151269
+#EXTINF:-1 tvg-id="" tvg-name="RMF MAXXX" tvg-logo="http://logo.tvmedia.io/images/radio/rmfmaxx.png" group-title="Radio Polskie Stacje",RMF MAXXX
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151271
+#EXTINF:-1 tvg-id="" tvg-name="Jedynka Polskie Radio" tvg-logo="http://logo.tvmedia.io/images/radio/jedynka.png" group-title="Radio Polskie Stacje",Jedynka Polskie Radio
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151272
+#EXTINF:-1 tvg-id="" tvg-name="TOK Fm" tvg-logo="http://logo.tvmedia.io/images/345a594604e431e35eb860d915dcab16.png" group-title="Radio Polskie Stacje",TOK Fm
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151274
+#EXTINF:-1 tvg-id="" tvg-name="Radio Plus - Gdańsk" tvg-logo="http://logo.tvmedia.io/images/radio/RadioPlusGdansk.png" group-title="Radio Polskie Stacje",Radio Plus - Gdańsk
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151277
+#EXTINF:-1 tvg-id="" tvg-name="Radio Plus" tvg-logo="http://logo.tvmedia.io/images/radio/RadioPlus.png" group-title="Radio Polskie Stacje",Radio Plus
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151280
+#EXTINF:-1 tvg-id="" tvg-name="Radio Swiss Jazz" tvg-logo="http://logo.tvmedia.io/images/radio/RadioSwissJazz.png" group-title="Radio Polskie Stacje",Radio Swiss Jazz
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151283
+#EXTINF:-1 tvg-id="" tvg-name="Radio 7 - Mława" tvg-logo="http://logo.tvmedia.io/images/radio/Radio7.png" group-title="Radio Polskie Stacje",Radio 7 - Mława
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151285
+#EXTINF:-1 tvg-id="" tvg-name="Radio Bercik Silesia" tvg-logo="http://logo.tvmedia.io/images/radio/RadioBercikSilesia.png" group-title="Radio Polskie Stacje",Radio Bercik Silesia
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151287
+#EXTINF:-1 tvg-id="" tvg-name="RMF Dance" tvg-logo="http://logo.tvmedia.io/images/radio/RMFDance.png" group-title="Radio Polskie Stacje",RMF Dance
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151288
+#EXTINF:-1 tvg-id="" tvg-name="Polskie Radio 24" tvg-logo="http://logo.tvmedia.io/images/radio/PolskieRadio24.png" group-title="Radio Polskie Stacje",Polskie Radio 24
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151289
+#EXTINF:-1 tvg-id="" tvg-name="Meloradio - Warszawa" tvg-logo="http://logo.tvmedia.io/images/radio/meloradio.png" group-title="Radio Polskie Stacje",Meloradio - Warszawa
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151291
+#EXTINF:-1 tvg-id="" tvg-name="RMF Classic" tvg-logo="http://logo.tvmedia.io/images/radio/RMFClassic.png" group-title="Radio Polskie Stacje",RMF Classic
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151292
+#EXTINF:-1 tvg-id="" tvg-name="Kiss FM UK" tvg-logo="http://logo.tvmedia.io/images/e2d2319c250d36d76eec25771f9f21fe.png" group-title="Radio Polskie Stacje",Kiss FM UK
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151294
+#EXTINF:-1 tvg-id="" tvg-name="Radio Plus - Warszawa" tvg-logo="http://logo.tvmedia.io/images/radio/RadioPlusWarszawa.png" group-title="Radio Polskie Stacje",Radio Plus - Warszawa
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151295
+#EXTINF:-1 tvg-id="" tvg-name="MUZO.FM" tvg-logo="http://logo.tvmedia.io/images/radio/MUZOFM.png" group-title="Radio Polskie Stacje",MUZO.FM
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151296
+#EXTINF:-1 tvg-id="" tvg-name="Meloradio - Kraków" tvg-logo="http://logo.tvmedia.io/images/radio/meloradiokrakow.png" group-title="Radio Polskie Stacje",Meloradio - Kraków
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151298
+#EXTINF:-1 tvg-id="" tvg-name="RMF FM - PRL" tvg-logo="http://logo.tvmedia.io/images/radio/RMFPRL.png" group-title="Radio Polskie Stacje",RMF FM - PRL
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151299
+#EXTINF:-1 tvg-id="" tvg-name="Radio Pogoda - Wrocław" tvg-logo="http://logo.tvmedia.io/images/89d5f31875c85c055b727b69382456b3.png" group-title="Radio Polskie Stacje",Radio Pogoda - Wrocław
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151301
+#EXTINF:-1 tvg-id="" tvg-name="Śląskie Radio" tvg-logo="http://logo.tvmedia.io/images/radio/SlaskieRadio.png" group-title="Radio Polskie Stacje",Śląskie Radio
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151302
+#EXTINF:-1 tvg-id="" tvg-name="Meloradio - Katowice" tvg-logo="http://logo.tvmedia.io/images/radio/meloradioKatowice.png" group-title="Radio Polskie Stacje",Meloradio - Katowice
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151306
+#EXTINF:-1 tvg-id="" tvg-name="RMF FM - 80s" tvg-logo="http://logo.tvmedia.io/images/radio/RMF80s.png" group-title="Radio Polskie Stacje",RMF FM - 80s
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151311
+#EXTINF:-1 tvg-id="" tvg-name="RMF Polskie Przeboje" tvg-logo="http://logo.tvmedia.io/images/radio/RMFPolskiePrzeboje.png" group-title="Radio Polskie Stacje",RMF Polskie Przeboje
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151312
+#EXTINF:-1 tvg-id="" tvg-name="Meloradio - Bielsko-Biała" tvg-logo="http://logo.tvmedia.io/images/radio/meloradioBielskoBiala.png" group-title="Radio Polskie Stacje",Meloradio - Bielsko-Biała
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151314
+#EXTINF:-1 tvg-id="" tvg-name="Chilli ZET Deep" tvg-logo="http://logo.tvmedia.io/images/radio/ChilliZETDeep.png" group-title="Radio Polskie Stacje",Chilli ZET Deep
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151319
+#EXTINF:-1 tvg-id="" tvg-name="Radio Gra Wrocław" tvg-logo="http://logo.tvmedia.io/images/radio/RadioGraWroclaw.png" group-title="Radio Polskie Stacje",Radio Gra Wrocław
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151321
+#EXTINF:-1 tvg-id="" tvg-name="Radio Kujawy" tvg-logo="http://logo.tvmedia.io/images/radio/RadioKujawy.png" group-title="Radio Polskie Stacje",Radio Kujawy
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151322
+#EXTINF:-1 tvg-id="" tvg-name="Meloradio - Toruń" tvg-logo="http://logo.tvmedia.io/images/radio/meloradioTorun.png" group-title="Radio Polskie Stacje",Meloradio - Toruń
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151323
+#EXTINF:-1 tvg-id="" tvg-name="Radio Trójka" tvg-logo="http://logo.tvmedia.io/images/radio/Trojka-PolskieRadio.png" group-title="Radio Polskie Stacje",Radio Trójka
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151328
+#EXTINF:-1 tvg-id="" tvg-name="RadioParty Kanał Główny" tvg-logo="http://logo.tvmedia.io/images/radio/RadioPartyKanalGłowny.png" group-title="Radio Polskie Stacje",RadioParty Kanał Główny
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151329
+#EXTINF:-1 tvg-id="" tvg-name="RMF Gold" tvg-logo="http://logo.tvmedia.io/images/radio/RMFGold.png" group-title="Radio Polskie Stacje",RMF Gold
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151332
+#EXTINF:-1 tvg-id="" tvg-name="Antyradio Classic Rock" tvg-logo="http://logo.tvmedia.io/images/radio/AntyradioClassicRock.png" group-title="Radio Polskie Stacje",Antyradio Classic Rock
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151334
+#EXTINF:-1 tvg-id="" tvg-name="Radio Gra Toruń" tvg-logo="http://logo.tvmedia.io/images/radio/RadioGRATorun.png" group-title="Radio Polskie Stacje",Radio Gra Toruń
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151338
+#EXTINF:-1 tvg-id="" tvg-name="RMF Love" tvg-logo="http://logo.tvmedia.io/images/radio/RMFLove.png" group-title="Radio Polskie Stacje",RMF Love
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151343
+#EXTINF:-1 tvg-id="" tvg-name="Slonsky Radio" tvg-logo="http://logo.tvmedia.io/images/radio/SlaskieRadio.png" group-title="Radio Polskie Stacje",Slonsky Radio
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151344
+#EXTINF:-1 tvg-id="" tvg-name="Radio ZET Kids" tvg-logo="http://logo.tvmedia.io/images/radio/RadioZETKids.png" group-title="Radio Polskie Stacje",Radio ZET Kids
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151345
+#EXTINF:-1 tvg-id="" tvg-name="Radio Tczew 100,8 FM" tvg-logo="http://logo.tvmedia.io/images/radio/RadioTczew.png" group-title="Radio Polskie Stacje",Radio Tczew 100,8 FM
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151349
+#EXTINF:-1 tvg-id="" tvg-name="Radio Czwórka" tvg-logo="http://logo.tvmedia.io/images/radio/Czworka-PolskieRadioProgram4.png" group-title="Radio Polskie Stacje",Radio Czwórka
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151351
+#EXTINF:-1 tvg-id="" tvg-name="RMF 90s" tvg-logo="http://logo.tvmedia.io/images/radio/RMF90s.png" group-title="Radio Polskie Stacje",RMF 90s
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151352
+#EXTINF:-1 tvg-id="" tvg-name="Radio HIT" tvg-logo="http://logo.tvmedia.io/images/radio/RadioHIT.png" group-title="Radio Polskie Stacje",Radio HIT
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151353
+#EXTINF:-1 tvg-id="" tvg-name="Radio Wesołe Ślonzoki" tvg-logo="http://logo.tvmedia.io/images/radio/RadioWesoleSlonzoki.png" group-title="Radio Polskie Stacje",Radio Wesołe Ślonzoki
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151357
+#EXTINF:-1 tvg-id="" tvg-name="Radio Dwójka" tvg-logo="http://logo.tvmedia.io/images/radio/Dwojka-PolskieRadioProgram2.png" group-title="Radio Polskie Stacje",Radio Dwójka
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151358
+#EXTINF:-1 tvg-id="" tvg-name="Energy 2000" tvg-logo="http://logo.tvmedia.io/images/radio/RadioPartyEnergy2000.png" group-title="Radio Polskie Stacje",Energy 2000
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151369
+#EXTINF:-1 tvg-id="" tvg-name="RMF Fitness Rock" tvg-logo="http://logo.tvmedia.io/images/radio/RMFFitnessRock.png" group-title="Radio Polskie Stacje",RMF Fitness Rock
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151382
+#EXTINF:-1 tvg-id="" tvg-name="RMF Fitness" tvg-logo="http://logo.tvmedia.io/images/radio/RMFFitnes.png" group-title="Radio Polskie Stacje",RMF Fitness
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151383
+#EXTINF:-1 tvg-id="" tvg-name="VOX FM" tvg-logo="http://logo.tvmedia.io/images/radio/VoxFM.png" group-title="Radio Polskie Stacje",VOX FM
+http://bocian.io:8880/wlodi1926/MjM3MDA2OTcx/151388
